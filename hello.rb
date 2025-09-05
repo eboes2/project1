@@ -1,1 +1,1 @@
-puts 'Hi'
+puts 'Hey'
